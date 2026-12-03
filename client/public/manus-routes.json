@@ -1,0 +1,6 @@
+{
+  "routes": [
+    { "path": "/", "title": "Razzak.shop" },
+    { "path": "/admin", "title": "Razzak.shop Admin" }
+  ]
+}
